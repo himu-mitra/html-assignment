@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Assignment</title>
+</head>
+
+<body>
+    <!-- Challenge - 1 Start-->
+    <div>
+        <div>
+            <h2>Challenge - 1: Basic Page Setup</h2>
+            <h1>Welcome to My Website</h1>
+            <p>Hi, I am Mitra. I am learning web development and working on small projects. This site is created for my
+                HTML
+                practice.</p>
+            <hr>
+        </div>
+        <!-- Challenge - 1 End-->
+
+        <!-- Challenge - 2 Start-->
+        <Div>
+            <h2>Challenge - 2: Lists</h2>
+            <h3>1. Ordered list: Top 5 Favourite Foods</h3>
+            <ol>
+                <li>Panta Bhat</li>
+                <li>Fish Bharta</li>
+                <li>Biryani</li>
+                <li>Rasgulla</li>
+                <li>Fuchka</li>
+            </ol>
+
+            <h3>2. Unordered list: Hobbies</h3>
+            <ul>
+                <li>Coding</li>
+                <li>Playing Chess</li>
+                <li>Reading Books</li>
+            </ul>
+
+            <h3>3. Nested list</h3>
+            <ul>
+                <li>Programming
+                    <ol>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                    </ol>
+                </li>
+                <li>Music
+                    <ul>
+                        <li>Guitar</li>
+                        <li>Vocals</li>
+                    </ul>
+                </li>
+            </ul>
+            <hr>
+        </Div>
+        <!-- Challenge - 2 End -->
+
+
+        <!-- Challenge - 3 Start -->
+        <div>
+            <h2>Challenge - 3: Links</h2>
+            <p>1. Link to Google (same tab): <a href="https://www.google.com">Google</a></p>
+            <p>2. Link to YouTube (new tab): <a href="https://www.youtube.com" target="_blank">YouTube</a></p>
+            <p>3. Internal link to Challenge - 7: <a href="#challenge-7">Go to Semantic Structure (Challenge - 7)</a>
+            </p>
+            <hr>
+        </div>
+        <!-- Challenge - 3 End -->
+
+
+        <!-- Challenge - 4 Start -->
+        <div>
+            <h2>Challenge - 4: Images</h2>
+            <figure>
+                <a href="https://himu-mitra-portfolio.vercel.app" target="_blank">
+                    <img src="./public/BioOfHimu.jpg" alt="Himu Mitra's Bio Image" width="400">
+                </a>
+                <figcaption>This is a sample image. Clicking it will open my portfolio.</figcaption>
+            </figure>
+            <hr>
+        </div>
+        <!-- Challenge - 4 End -->
+
+
+        <!-- Challenge - 5 Start -->
+        <div>
+            <h2 id="challenge-5">Challenge - 5: Tables</h2>
+            <table border="1" cellpadding="6" cellspacing="0">
+                <caption><strong>My Marksheet</strong></caption>
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bangla</td>
+                        <td>85</td>
+                        <td>A+</td>
+                    </tr>
+                    <tr>
+                        <td>English</td>
+                        <td>78</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematics</td>
+                        <td>83</td>
+                        <td>A+</td>
+                    </tr>
+                    <tr>
+                        <td>ICT</td>
+                        <td>94</td>
+                        <td>A+</td>
+                    </tr>
+                </tbody>
+            </table>
+            <hr>
+        </div>
+        <!-- Challenge - 5 End -->
+
+
+        <!-- Challenge - 6 Start -->
+        <div>
+            <h2>Challenge - 6: Multimedia</h2>
+            <h3>Audio</h3>
+            <audio controls>
+                <source src="./public/EI_MAYABI_CHANDER_RAATE_Music.mp3" type="audio/mpeg">
+                Your browser does not support the audio tag.
+            </audio>
+            <p>The above is an audio player. You can play or stop the sound.</p>
+
+
+            <h3>Video</h3>
+            <video controls width="480">
+                <source src="./public/EI_MAYABI_CHANDER_RAATE.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <p>The above is a video player. You can listen "Ei Mayabi Chander Raate" sung by Chamok Hasan. Also you can
+                control the video.</p>
+            <hr>
+        </div>
+        <!-- Challenge - 6 End -->
+
+
+        <!-- Challenge - 7 Start -->
+        <div>
+            <h2 id="challenge-7">Challenge - 7: Semantic Structure</h2>
+            <header>
+                <h1>My Site Header</h1>
+            </header>
+
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <main>
+                <article>
+                    <h2>Article Title: Learning HTML</h2>
+                    <p id="about">HTML is the basic structure of web pages. We use it to create the layout and add
+                        various elements to a page.</p>
+                </article>
+            </main>
+
+            <footer>
+                <p id="contact">Contact: shaiket.mitra21@gmail.com</p>
+            </footer>
+            <hr>
+        </div>
+        <!-- Challenge - 7 End -->
+
+
+        <!-- Challenge - 8 Start -->
+        <div>
+            <h2>Challenge - 8: Forms with Validation</h2>
+            <form action="#">
+                <label for="username">Username:</label><br>
+                <input type="text" id="username" name="username" required><br><br>
+
+                <label for="password">Password:</label><br>
+                <input type="password" id="password" name="password" required><br><br>
+
+                <label>
+                    <input type="checkbox" name="remember"> Remember Me
+                </label><br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+            <hr>
+        </div>
+        <!-- Challenge - 8 End -->
+
+        <!-- Challenge - 9 Start -->
+        <div>
+            <h2>Challenge - 9: Blog Article</h2>
+            <article>
+                <h2>The Simple Path to Programming</h2>
+                <p><em>Date:</em> October 13, 2025 | <em>Author:</em> Himu Mitra</p>
+
+                <p>First paragraph: Here we add some dummy text to make the article look full. Starting with basic
+                    knowledge makes learning easier.</p>
+                <figure>
+                    <img src="./public/halum.jpg" alt="Article Image" width="400">
+                    <figcaption>An image inside the article.</figcaption>
+                </figure>
+
+                <p>Second paragraph: More practice improves skills. Regular exercises and small projects make learning
+                    faster.</p>
+            </article>
+            <hr>
+        </div>
+        <!-- Challenge - 9 End -->
+
+
+        <!-- Challenge - 10 Start -->
+        <div>
+            <h2>Challenge - 10: Product Listing Page</h2>
+            <p>Below is a simple list of 5 products (displayed in basic HTML without CSS).</p>
+
+            <div>
+                <h3>Product 1</h3>
+                <a href="https://www.mitramartbd.com/products/fastfood-sweets/688e2af632c5626cc3c1747b"
+                    target="_blank">Chicken Biryani</a><br>
+                <img src="./public/product_1.png" alt="Product one image" width="250" height="250"><br>
+                <p>Price: ৳150 | Category: Rice</p>
+            </div>
+            <hr>
+            <div>
+                <h3>Product 2</h3>
+                <a href="https://www.mitramartbd.com/products/fastfood-sweets/6891f625a300d45c4c73e46a"
+                    target="_blank">Cotpoti</a><br>
+                <img src="./public/product_2.png" alt="Product two image" width="250" height="250"><br>
+                <p>Price: ৳50 | Category: Fast-Food</p>
+            </div>
+            <hr>
+            <div>
+                <h3>Product 3</h3>
+                <a href="https://www.mitramartbd.com/products/groceries/687bb9e67dd9fdebf270ac99" target="_blank">ACI
+                    Pure Flour 1kg -
+                    Atta</a><br>
+                <img src="./public/atta.png" alt="Product three image" width="250" height="250"><br>
+                <p>Price: ৳60 | Category: Grocery</p>
+            </div>
+            <hr>
+            <div>
+                <h3>Product 4</h3>
+                <a href="https://www.mitramartbd.com/products/kachabazar/6882f880728cd310605bf387"
+                    target="_blank">Badhakopi 1
+                    kg</a><br>
+                <img src="./public/badhakopis.webp" alt="Product four image" width="250" height="250"><br>
+                <p>Price: ৳100 | Category: Vegetable</p>
+            </div>
+            <hr>
+            <div>
+                <h3>Product 5</h3>
+                <a href="https://www.mitramartbd.com/products/snacks/6883158d744acb1abbb21aab" target="_blank">Polar Doi
+                    110 ml</a><br>
+                <img src="./public/ice.webp" alt="Product five image" width="250" height="250"><br>
+                <p>Price: ৳60 | Category: Ice Cream</p>
+            </div>
+        </div>
+        <!-- Challenge - 10 End -->
+    </div>
+</body>
+
+</html>
